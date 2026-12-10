@@ -1,5 +1,13 @@
 [
   {
+    "title": "Final Fantasy Resonance",
+    "appid": 3259780,
+    "image": "https://cdn2.steamgriddb.com/grid/a1d71af896ce3720e88758d3fd9c0a8d.jpg",
+    "download_url": "https://download.luamanifest.com/fixes/finalfantasyreso.zip",
+    "category": "Denuvo",
+    "description": ""
+  },
+  {
     "title": "Phantom Blade Zero",
     "appid": 4115450,
     "image": "https://cdn2.steamgriddb.com/grid/2470e3a630ce607b21eee976602842dc.png",
