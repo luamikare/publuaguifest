@@ -1110,6 +1110,14 @@
     "download_url": "https://download.luamanifest.com/fixes/metaphorrefantazio.zip",
     "category": "Denuvo",
     "description": ""
+  },
+  {
+    "title": "Battlefield™ V",
+    "appid": 1238810,
+    "image": "https://cdn2.steamgriddb.com/grid/6d44d555d66bef025eb4c4f3b0355fc6.png",
+    "download_url": "https://download.luamanifest.com/fixes/battle5.zip",
+    "category": "EA",
+    "description": ""
   }
 ]
 
