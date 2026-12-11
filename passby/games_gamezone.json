@@ -1102,6 +1102,14 @@
     "download_url": "https://download.luamanifest.com/fixes/atomfall.zip",
     "category": "Denuvo",
     "description": ""
+  },
+  {
+    "title": "Metaphor: ReFantazio",
+    "appid": 2679460,
+    "image": "https://cdn2.steamgriddb.com/grid/7febb9395de45df61740c518ea279af7.jpg",
+    "download_url": "https://download.luamanifest.com/fixes/metaphorrefantazio.zip",
+    "category": "Denuvo",
+    "description": ""
   }
 ]
 
